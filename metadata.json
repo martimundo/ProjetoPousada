@@ -1,0 +1,5 @@
+{
+  "name": "Pousada Monte Belo",
+  "description": "A refined and welcoming landing page for Pousada Monte Belo in Angra dos Reis, featuring accommodations, location, and contact information.",
+  "requestFramePermissions": ["geolocation"]
+}
